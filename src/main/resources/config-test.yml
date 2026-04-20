@@ -1,0 +1,56 @@
+# ============================================================
+# Environment Configuration: TEST
+# Loaded when -Denv=test (default)
+# ============================================================
+
+application:
+  baseUrl: "https://demowebshop.tricentis.com"
+  loginPath: "/login"
+  searchPath: "/search"
+  cartPath: "/cart"
+
+credentials:
+  email: "qa.user123@mailinator.com"
+  password: "Engineer@09876"
+
+browser:
+  default: "chrome"
+  headless: false
+  # Window size for consistent rendering
+  windowWidth: 1920
+  windowHeight: 1080
+  # Implicit wait should be 0 when using explicit waits
+  implicitWait: 0
+
+timeouts:
+  # Explicit wait timeout in seconds
+  explicitWait: 20
+  # Page load timeout
+  pageLoad: 30
+  # Script execution timeout
+  scriptTimeout: 10
+
+product:
+  searchKeyword: "computer"
+  expectedProductName: "Build your own computer"
+
+checkout:
+  # Dummy billing details
+  firstName: "QA"
+  lastName: "Tester"
+  email: "qa.user123@mailinator.com"
+  company: "Test Corp"
+  country: "United States"
+  state: "California"
+  city: "Los Angeles"
+  address: "123 Test Street"
+  zip: "90001"
+  phone: "555-0100"
+
+reporting:
+  screenshotOnFailure: true
+  screenshotsPath: "target/reports/screenshots"
+  extentReportPath: "target/reports/ExtentReport.html"
+
+logging:
+  level: "INFO"

@@ -1,0 +1,50 @@
+# ============================================================
+# Environment Configuration: DEV
+# Loaded when -Denv=dev
+# ============================================================
+
+application:
+  baseUrl: "https://demowebshop.tricentis.com"
+  loginPath: "/login"
+  searchPath: "/search"
+  cartPath: "/cart"
+
+credentials:
+  email: "qa.user123@mailinator.com"
+  password: "Engineer@09876"
+
+browser:
+  default: "chrome"
+  headless: false
+  windowWidth: 1920
+  windowHeight: 1080
+  implicitWait: 0
+
+timeouts:
+  explicitWait: 30
+  pageLoad: 45
+  scriptTimeout: 15
+
+product:
+  searchKeyword: "computer"
+  expectedProductName: "Build your own computer"
+
+checkout:
+  firstName: "Dev"
+  lastName: "Tester"
+  email: "qa.user123@mailinator.com"
+  company: "Dev Corp"
+  country: "United States"
+  state: "California"
+  city: "San Francisco"
+  address: "456 Dev Avenue"
+  zip: "94102"
+  phone: "555-0200"
+
+reporting:
+  screenshotOnFailure: true
+  screenshotsPath: "target/reports/screenshots"
+  extentReportPath: "target/reports/ExtentReport.html"
+
+logging:
+  level: "DEBUG"

@@ -1,0 +1,364 @@
+2026-04-19 10:19:57.686 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:19:57.686 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:19:57.686 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:19:57.687 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 10:19:57.687 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 10:19:57.687 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-2]
+2026-04-19 10:19:57.687 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:19:57.687 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:19:57.687 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:00.100 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page.
+2026-04-19 10:20:00.100 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Log in with valid credentials.
+2026-04-19 10:20:00.100 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Non-existent user
+2026-04-19 10:20:02.972 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Submit login with random invalid credentials.
+2026-04-19 10:20:03.092 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=nonexistent@example.com
+2026-04-19 10:20:03.808 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Assert URL still contains '/login'.
+2026-04-19 10:20:03.818 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] User correctly remained on the login page after failed login.
+2026-04-19 10:20:03.819 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testStaysOnLoginPageAfterFailedLogin] | Status: [PASSED]
+2026-04-19 10:20:03.851 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 10:20:03.872 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Non-existent user
+2026-04-19 10:20:03.874 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 10:20:03.912 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:03.912 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 10:20:03.912 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:03.955 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:03.955 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 10:20:03.956 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:04.233 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Click logout and verify user is no longer authenticated.
+2026-04-19 10:20:04.467 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Valid email, wrong password
+2026-04-19 10:20:04.482 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Open homepage and navigate to login page.
+2026-04-19 10:20:04.989 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [PASS] Logout test passed. User successfully logged out.
+2026-04-19 10:20:04.991 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLogout] | Status: [PASSED]
+2026-04-19 10:20:07.426 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=qa.user123@mailinator.com
+2026-04-19 10:20:07.434 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter valid credentials and submit login form.
+2026-04-19 10:20:07.984 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 10:20:08.009 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Valid email, wrong password
+2026-04-19 10:20:08.010 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 10:20:08.094 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:08.094 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 10:20:08.094 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:20:08.253 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify user is logged in — logout link visible in header.
+2026-04-19 10:20:08.260 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify logged-in account name matches the email used for login.
+2026-04-19 10:20:08.274 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] Login test passed. User logged in as: qa.user123@mailinator.com
+2026-04-19 10:20:08.527 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Invalid email domain
+2026-04-19 10:20:08.972 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testSuccessfulLogin] | Status: [PASSED]
+2026-04-19 10:20:11.687 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=bademail@fake.com
+2026-04-19 10:20:12.232 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 10:20:12.249 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Invalid email domain
+2026-04-19 10:20:12.250 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 10:20:12.413 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:20:12.413 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:20:12.413 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Cart Tests-1]
+2026-04-19 10:20:12.413 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Cart Tests-2]
+2026-04-19 10:20:12.413 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:20:12.413 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:20:12.841 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [STEP] Login and add product to cart.
+2026-04-19 10:20:12.867 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [STEP] Login and navigate directly to cart.
+2026-04-19 10:20:16.910 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [STEP] Verify cart page URL.
+2026-04-19 10:20:16.927 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [PASS] Cart page loaded correctly at URL: https://demowebshop.tricentis.com/cart
+2026-04-19 10:20:18.083 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - Tearing down test: [testCartPageLoadsCorrectly] | Status: [PASSED]
+2026-04-19 10:20:19.325 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [STEP] Navigate to cart and assert product is listed.
+2026-04-19 10:20:20.130 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [PASS] Cart correctly shows product: 'Build your own computer'.
+2026-04-19 10:20:21.771 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - Tearing down test: [testCartReflectsAddedProduct] | Status: [PASSED]
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-1]
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-2]
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:21.870 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:21.871 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-3]
+2026-04-19 10:20:21.871 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:22.439 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Login, search, add product to cart.
+2026-04-19 10:20:22.454 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 1: Open homepage.
+2026-04-19 10:20:22.454 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Scenario: Config-based billing details | Details: CheckoutDetails{name='QA Tester', email='qa.user123@mailinator.com', country='United States', city='Los Angeles'}
+2026-04-19 10:20:25.086 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 2: Navigate to login and authenticate.
+2026-04-19 10:20:26.507 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Login successful. User authenticated: qa.user123@mailinator.com
+2026-04-19 10:20:26.508 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 3: Search for product keyword: 'computer'.
+2026-04-19 10:20:27.569 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Search returned 4 result(s).
+2026-04-19 10:20:27.569 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 4: Navigate to product page.
+2026-04-19 10:20:28.483 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Navigated to product page: 'Build your own computer'.
+2026-04-19 10:20:28.483 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 4b: Select default configuration options and add product to cart.
+2026-04-19 10:20:28.992 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Navigate to cart and verify.
+2026-04-19 10:20:29.150 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Product added to cart. Notification: The product has been added to your shopping cart
+2026-04-19 10:20:29.150 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 5: Navigate to cart and verify product is listed.
+2026-04-19 10:20:29.920 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Cart verification passed. Cart contains: [Build your own computer, Edit]
+2026-04-19 10:20:29.979 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Cart verified. Item count: 1 | Product 'Build your own computer' is listed.
+2026-04-19 10:20:29.979 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 6: Proceed to checkout from cart.
+2026-04-19 10:20:31.905 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testAddToCartAndVerify] | Status: [PASSED]
+2026-04-19 10:20:31.990 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:31.990 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-1]
+2026-04-19 10:20:31.990 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:32.414 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Login and search for 'computer'.
+2026-04-19 10:20:33.202 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Navigated to checkout page.
+2026-04-19 10:20:33.202 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 7: Fill billing address from config.
+2026-04-19 10:20:33.570 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Billing details filled: CheckoutDetails{name='QA Tester', email='qa.user123@mailinator.com', country='United States', city='Los Angeles'}
+2026-04-19 10:20:33.570 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 8: Continue through checkout steps — shipping & payment method.
+2026-04-19 10:20:37.859 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Select product and verify product page loads.
+2026-04-19 10:20:38.770 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Data-driven checkout passed for scenario: Config-based billing details
+2026-04-19 10:20:39.045 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Product navigation test passed. Product: Build your own computer
+2026-04-19 10:20:40.120 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCheckoutWithDifferentBillingDetails] | Status: [PASSED]
+2026-04-19 10:20:40.208 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:40.208 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-2]
+2026-04-19 10:20:40.208 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:20:40.420 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testSearchAndProductNavigation] | Status: [PASSED]
+2026-04-19 10:20:40.605 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Scenario: New York billing details | Details: CheckoutDetails{name='Jane Smith', email='qa.user123@mailinator.com', country='United States', city='New York City'}
+2026-04-19 10:20:49.335 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCompletePurchaseFlow] | Status: [FAILED]
+2026-04-19 10:20:54.126 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Data-driven checkout passed for scenario: New York billing details
+2026-04-19 10:20:55.459 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCheckoutWithDifferentBillingDetails] | Status: [PASSED]
+2026-04-19 10:46:44.787 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:44.787 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:44.787 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:44.788 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 10:46:44.788 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 10:46:44.788 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-2]
+2026-04-19 10:46:44.788 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:44.788 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:44.788 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:45.769 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page.
+2026-04-19 10:46:45.771 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Non-existent user
+2026-04-19 10:46:45.769 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Log in with valid credentials.
+2026-04-19 10:46:48.859 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Submit login with random invalid credentials.
+2026-04-19 10:46:48.859 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=nonexistent@example.com
+2026-04-19 10:46:49.497 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 10:46:49.516 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Non-existent user
+2026-04-19 10:46:49.517 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 10:46:49.599 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:49.599 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 10:46:49.599 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:49.867 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Click logout and verify user is no longer authenticated.
+2026-04-19 10:46:49.887 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Assert URL still contains '/login'.
+2026-04-19 10:46:49.909 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] User correctly remained on the login page after failed login.
+2026-04-19 10:46:49.911 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testStaysOnLoginPageAfterFailedLogin] | Status: [PASSED]
+2026-04-19 10:46:50.011 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:50.012 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 10:46:50.012 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:50.028 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Valid email, wrong password
+2026-04-19 10:46:50.416 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Open homepage and navigate to login page.
+2026-04-19 10:46:50.612 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [PASS] Logout test passed. User successfully logged out.
+2026-04-19 10:46:50.612 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLogout] | Status: [PASSED]
+2026-04-19 10:46:52.969 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=qa.user123@mailinator.com
+2026-04-19 10:46:53.154 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter valid credentials and submit login form.
+2026-04-19 10:46:53.663 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 10:46:53.683 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Valid email, wrong password
+2026-04-19 10:46:53.684 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 10:46:53.763 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:53.763 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 10:46:53.763 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 10:46:53.974 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify user is logged in — logout link visible in header.
+2026-04-19 10:46:53.993 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify logged-in account name matches the email used for login.
+2026-04-19 10:46:54.012 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] Login test passed. User logged in as: qa.user123@mailinator.com
+2026-04-19 10:46:54.193 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Invalid email domain
+2026-04-19 10:46:54.738 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testSuccessfulLogin] | Status: [PASSED]
+2026-04-19 10:46:57.342 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=bademail@fake.com
+2026-04-19 10:46:57.822 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 10:46:57.840 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Invalid email domain
+2026-04-19 10:46:57.840 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 10:46:58.027 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:46:58.027 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:46:58.028 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Cart Tests-2]
+2026-04-19 10:46:58.028 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Cart Tests-1]
+2026-04-19 10:46:58.028 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:46:58.028 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 10:46:58.476 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [STEP] Login and add product to cart.
+2026-04-19 10:46:58.495 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [STEP] Login and navigate directly to cart.
+2026-04-19 10:47:02.560 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [STEP] Verify cart page URL.
+2026-04-19 10:47:02.573 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [PASS] Cart page loaded correctly at URL: https://demowebshop.tricentis.com/cart
+2026-04-19 10:47:04.234 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - Tearing down test: [testCartPageLoadsCorrectly] | Status: [PASSED]
+2026-04-19 10:47:05.412 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [STEP] Navigate to cart and assert product is listed.
+2026-04-19 10:47:06.262 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [PASS] Cart correctly shows product: 'Build your own computer'.
+2026-04-19 10:47:07.714 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - Tearing down test: [testCartReflectsAddedProduct] | Status: [PASSED]
+2026-04-19 10:47:07.815 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-3]
+2026-04-19 10:47:07.815 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-1]
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-2]
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:07.816 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:08.363 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 1: Open homepage.
+2026-04-19 10:47:08.384 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Scenario: Config-based billing details | Details: CheckoutDetails{name='QA Tester', email='qa.user123@mailinator.com', country='United States', city='Los Angeles'}
+2026-04-19 10:47:08.395 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Login, search, add product to cart.
+2026-04-19 10:47:10.978 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 2: Navigate to login and authenticate.
+2026-04-19 10:47:12.535 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Login successful. User authenticated: qa.user123@mailinator.com
+2026-04-19 10:47:12.535 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 3: Search for product keyword: 'computer'.
+2026-04-19 10:47:13.396 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Search returned 4 result(s).
+2026-04-19 10:47:13.397 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 4: Navigate to product page.
+2026-04-19 10:47:14.253 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Navigated to product page: 'Build your own computer'.
+2026-04-19 10:47:14.253 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 4b: Select default configuration options and add product to cart.
+2026-04-19 10:47:14.902 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Navigate to cart and verify.
+2026-04-19 10:47:14.947 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Product added to cart. Notification: The product has been added to your shopping cart
+2026-04-19 10:47:14.948 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 5: Navigate to cart and verify product is listed.
+2026-04-19 10:47:15.792 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Cart verified. Item count: 1 | Product 'Build your own computer' is listed.
+2026-04-19 10:47:15.792 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 6: Proceed to checkout from cart.
+2026-04-19 10:47:15.817 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Cart verification passed. Cart contains: [Build your own computer, Edit]
+2026-04-19 10:47:17.351 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testAddToCartAndVerify] | Status: [PASSED]
+2026-04-19 10:47:17.392 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Navigated to checkout page.
+2026-04-19 10:47:17.392 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 7: Fill billing address from config.
+2026-04-19 10:47:17.437 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:17.438 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-1]
+2026-04-19 10:47:17.438 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:17.831 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Billing details filled: CheckoutDetails{name='QA Tester', email='qa.user123@mailinator.com', country='United States', city='Los Angeles'}
+2026-04-19 10:47:17.832 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 8: Continue through checkout steps — shipping & payment method.
+2026-04-19 10:47:17.928 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Login and search for 'computer'.
+2026-04-19 10:47:23.030 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Select product and verify product page loads.
+2026-04-19 10:47:23.319 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Data-driven checkout passed for scenario: Config-based billing details
+2026-04-19 10:47:24.790 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Product navigation test passed. Product: Build your own computer
+2026-04-19 10:47:24.797 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCheckoutWithDifferentBillingDetails] | Status: [PASSED]
+2026-04-19 10:47:24.886 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:24.886 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-2]
+2026-04-19 10:47:24.886 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 10:47:25.259 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Scenario: New York billing details | Details: CheckoutDetails{name='Jane Smith', email='qa.user123@mailinator.com', country='United States', city='New York City'}
+2026-04-19 10:47:26.215 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testSearchAndProductNavigation] | Status: [PASSED]
+2026-04-19 10:47:33.611 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCompletePurchaseFlow] | Status: [FAILED]
+2026-04-19 10:47:39.187 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Data-driven checkout passed for scenario: New York billing details
+2026-04-19 10:47:40.579 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCheckoutWithDifferentBillingDetails] | Status: [PASSED]
+2026-04-19 11:06:45.490 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:45.489 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:45.489 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:45.490 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-2]
+2026-04-19 11:06:45.490 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 11:06:45.490 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 11:06:45.490 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:45.491 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:45.491 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:46.733 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page.
+2026-04-19 11:06:46.733 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Log in with valid credentials.
+2026-04-19 11:06:46.734 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Non-existent user
+2026-04-19 11:06:49.811 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=nonexistent@example.com
+2026-04-19 11:06:49.867 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Submit login with random invalid credentials.
+2026-04-19 11:06:50.456 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 11:06:50.483 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Non-existent user
+2026-04-19 11:06:50.485 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 11:06:50.578 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:50.578 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 11:06:50.578 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:51.020 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Assert URL still contains '/login'.
+2026-04-19 11:06:51.037 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] User correctly remained on the login page after failed login.
+2026-04-19 11:06:51.039 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testStaysOnLoginPageAfterFailedLogin] | Status: [PASSED]
+2026-04-19 11:06:51.068 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Valid email, wrong password
+2026-04-19 11:06:51.125 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:51.125 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 11:06:51.126 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:51.167 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Click logout and verify user is no longer authenticated.
+2026-04-19 11:06:51.698 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Open homepage and navigate to login page.
+2026-04-19 11:06:51.876 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [PASS] Logout test passed. User successfully logged out.
+2026-04-19 11:06:51.877 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLogout] | Status: [PASSED]
+2026-04-19 11:06:53.995 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=qa.user123@mailinator.com
+2026-04-19 11:06:54.546 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 11:06:54.568 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Valid email, wrong password
+2026-04-19 11:06:54.569 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 11:06:54.650 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:54.651 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 11:06:54.651 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 11:06:54.734 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter valid credentials and submit login form.
+2026-04-19 11:06:55.159 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Invalid email domain
+2026-04-19 11:06:55.611 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify user is logged in — logout link visible in header.
+2026-04-19 11:06:55.624 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify logged-in account name matches the email used for login.
+2026-04-19 11:06:55.642 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] Login test passed. User logged in as: qa.user123@mailinator.com
+2026-04-19 11:06:56.367 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testSuccessfulLogin] | Status: [PASSED]
+2026-04-19 11:06:58.134 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=bademail@fake.com
+2026-04-19 11:06:58.689 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 11:06:58.710 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Invalid email domain
+2026-04-19 11:06:58.711 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 11:06:58.915 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 11:06:58.915 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 11:06:58.916 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Cart Tests-2]
+2026-04-19 11:06:58.916 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Cart Tests-1]
+2026-04-19 11:06:58.916 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 11:06:58.916 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - ========================================
+2026-04-19 11:06:59.478 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [STEP] Login and add product to cart.
+2026-04-19 11:06:59.491 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [STEP] Login and navigate directly to cart.
+2026-04-19 11:07:03.805 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [STEP] Verify cart page URL.
+2026-04-19 11:07:03.819 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - [PASS] Cart page loaded correctly at URL: https://demowebshop.tricentis.com/cart
+2026-04-19 11:07:04.964 [TestNG-test-Cart Tests-1] INFO  com.qa.webshop.tests.CartTest - Tearing down test: [testCartPageLoadsCorrectly] | Status: [PASSED]
+2026-04-19 11:07:05.970 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [STEP] Navigate to cart and assert product is listed.
+2026-04-19 11:07:06.826 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - [PASS] Cart correctly shows product: 'Build your own computer'.
+2026-04-19 11:07:08.256 [TestNG-test-Cart Tests-2] INFO  com.qa.webshop.tests.CartTest - Tearing down test: [testCartReflectsAddedProduct] | Status: [PASSED]
+2026-04-19 11:07:08.359 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:08.359 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:08.359 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-3]
+2026-04-19 11:07:08.359 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-1]
+2026-04-19 11:07:08.359 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:08.359 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:08.360 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:08.360 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-2]
+2026-04-19 11:07:08.360 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:09.092 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Login, search, add product to cart.
+2026-04-19 11:07:09.093 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 1: Open homepage.
+2026-04-19 11:07:09.094 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Scenario: Config-based billing details | Details: CheckoutDetails{name='QA Tester', email='qa.user123@mailinator.com', country='United States', city='Los Angeles'}
+2026-04-19 11:07:11.870 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 2: Navigate to login and authenticate.
+2026-04-19 11:07:13.431 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Login successful. User authenticated: qa.user123@mailinator.com
+2026-04-19 11:07:13.432 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 3: Search for product keyword: 'computer'.
+2026-04-19 11:07:14.368 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Search returned 4 result(s).
+2026-04-19 11:07:14.369 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 4: Navigate to product page.
+2026-04-19 11:07:15.216 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Navigated to product page: 'Build your own computer'.
+2026-04-19 11:07:15.216 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 4b: Select default configuration options and add product to cart.
+2026-04-19 11:07:15.462 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Navigate to cart and verify.
+2026-04-19 11:07:15.919 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Product added to cart. Notification: The product has been added to your shopping cart
+2026-04-19 11:07:15.919 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 5: Navigate to cart and verify product is listed.
+2026-04-19 11:07:16.315 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Cart verification passed. Cart contains: [Build your own computer, Edit]
+2026-04-19 11:07:16.759 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Cart verified. Item count: 1 | Product 'Build your own computer' is listed.
+2026-04-19 11:07:16.759 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 6: Proceed to checkout from cart.
+2026-04-19 11:07:17.818 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testAddToCartAndVerify] | Status: [PASSED]
+2026-04-19 11:07:17.901 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:17.901 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-1]
+2026-04-19 11:07:17.901 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:18.199 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Navigated to checkout page.
+2026-04-19 11:07:18.199 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 7: Fill billing address from config.
+2026-04-19 11:07:18.479 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Login and search for 'computer'.
+2026-04-19 11:07:18.844 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Billing details filled: CheckoutDetails{name='QA Tester', email='qa.user123@mailinator.com', country='United States', city='Los Angeles'}
+2026-04-19 11:07:18.845 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Step 8: Continue through checkout steps — shipping & payment method.
+2026-04-19 11:07:23.226 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Data-driven checkout passed for scenario: Config-based billing details
+2026-04-19 11:07:23.421 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Select product and verify product page loads.
+2026-04-19 11:07:24.615 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Product navigation test passed. Product: Build your own computer
+2026-04-19 11:07:24.628 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCheckoutWithDifferentBillingDetails] | Status: [PASSED]
+2026-04-19 11:07:24.718 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:24.718 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-E2E Purchase Flow Tests-2]
+2026-04-19 11:07:24.719 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - ========================================
+2026-04-19 11:07:25.205 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [STEP] Scenario: New York billing details | Details: CheckoutDetails{name='Jane Smith', email='qa.user123@mailinator.com', country='United States', city='New York City'}
+2026-04-19 11:07:25.942 [TestNG-test-E2E Purchase Flow Tests-1] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testSearchAndProductNavigation] | Status: [PASSED]
+2026-04-19 11:07:34.591 [TestNG-test-E2E Purchase Flow Tests-3] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCompletePurchaseFlow] | Status: [FAILED]
+2026-04-19 11:07:38.281 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - [PASS] Data-driven checkout passed for scenario: New York billing details
+2026-04-19 11:07:39.642 [TestNG-test-E2E Purchase Flow Tests-2] INFO  com.qa.webshop.tests.E2EPurchaseFlowTest - Tearing down test: [testCheckoutWithDifferentBillingDetails] | Status: [PASSED]
+2026-04-19 13:12:33.334 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:33.334 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:33.334 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:33.334 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 13:12:33.335 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:33.335 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 13:12:33.335 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-2]
+2026-04-19 13:12:33.335 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:33.335 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:34.428 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Log in with valid credentials.
+2026-04-19 13:12:34.428 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page.
+2026-04-19 13:12:34.428 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Non-existent user
+2026-04-19 13:12:37.452 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Submit login with random invalid credentials.
+2026-04-19 13:12:37.455 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=nonexistent@example.com
+2026-04-19 13:12:38.194 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 13:12:38.215 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Non-existent user
+2026-04-19 13:12:38.217 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 13:12:38.268 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Assert URL still contains '/login'.
+2026-04-19 13:12:38.276 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [PASS] User correctly remained on the login page after failed login.
+2026-04-19 13:12:38.277 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testStaysOnLoginPageAfterFailedLogin] | Status: [PASSED]
+2026-04-19 13:12:38.304 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:38.304 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 13:12:38.304 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:38.359 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:38.359 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-3]
+2026-04-19 13:12:38.359 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:38.668 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [STEP] Click logout and verify user is no longer authenticated.
+2026-04-19 13:12:38.795 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Valid email, wrong password
+2026-04-19 13:12:38.842 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Open homepage and navigate to login page.
+2026-04-19 13:12:39.520 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - [PASS] Logout test passed. User successfully logged out.
+2026-04-19 13:12:39.521 [TestNG-test-Login Tests-2] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLogout] | Status: [PASSED]
+2026-04-19 13:12:41.835 [TestNG-test-Login Tests-3] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter valid credentials and submit login form.
+2026-04-19 13:12:41.946 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Enter invalid credentials: email=qa.user123@mailinator.com
+2026-04-19 13:12:42.472 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Verify error message is displayed on the login page.
+2026-04-19 13:12:42.489 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [PASS] Invalid login correctly rejected for scenario: Valid email, wrong password
+2026-04-19 13:12:42.490 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Tearing down test: [testLoginWithInvalidCredentials] | Status: [PASSED]
+2026-04-19 13:12:42.572 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:42.573 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - Setting up test — Browser: [chrome] | Thread: [TestNG-test-Login Tests-1]
+2026-04-19 13:12:42.573 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - ========================================
+2026-04-19 13:12:42.970 [TestNG-test-Login Tests-1] INFO  com.qa.webshop.tests.LoginTest - [STEP] Navigate to login page. Scenario: Invalid email domain

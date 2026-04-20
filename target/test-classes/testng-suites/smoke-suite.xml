@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Smoke Suite — fast critical-path tests only.
+    Intended for: post-deploy validation, PR gates, on every commit.
+    Runtime target: < 5 minutes.
+
+    Run: mvn test -Dtestng.suite=src/test/resources/testng-suites/smoke-suite.xml
+-->
+<suite name="Webshop Smoke Suite"
+       verbose="1"
+       parallel="methods"
+       thread-count="2">
+
+    <listeners>
+        <listener class-name="com.qa.webshop.listeners.ExtentReportListener"/>
+        <listener class-name="com.qa.webshop.listeners.RetryListener"/>
+    </listeners>
+
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Smoke Tests" preserve-order="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qa.webshop.tests.LoginTest"/>
+            <class name="com.qa.webshop.tests.CartTest"/>
+            <class name="com.qa.webshop.tests.E2EPurchaseFlowTest"/>
+        </classes>
+    </test>
+
+</suite>

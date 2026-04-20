@@ -1,0 +1,4 @@
+com/qa/webshop/tests/E2EPurchaseFlowTest.class
+com/qa/webshop/tests/BaseTest.class
+com/qa/webshop/tests/LoginTest.class
+com/qa/webshop/tests/CartTest.class
